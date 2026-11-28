@@ -1,14 +1,31 @@
 [
   {
-    "id": "grand-theft-auto-vi-proves-why-efficiency-isn-t-a-virtue-51pzja",
-    "title": "TechCrunch：Grand Theft Auto VI proves why efficiency isn’t a virtue",
-    "summary": "据 TechCrunch 官方信息，On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launc…",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-    "date": "2026-11-26",
-    "category": "AI产品",
+    "id": "ai-chat-exporter-export-chatgpt-claude-and-gemini-chats-to-pdf-word-and--kkosrw",
+    "title": "Hacker News：AI Chat Exporter – Export ChatGPT, Claude and Gemini Chats to PDF, Word and MD",
+    "summary": "据 Hacker News 官方信息，Article URL: https://chromewebstore.google.com/detail/ai-chat-exporter/ommhdalgmeblbobfapgeomipinhieifo Comments URL: https://news.ycombinat…",
+    "source": "Hacker News",
+    "url": "https://chromewebstore.google.com/detail/ai-chat-exporter/ommhdalgmeblbobfapgeomipinhieifo",
+    "date": "2026-11-28",
+    "category": "大模型",
     "tags": [
-      "Anthropic"
+      "Google",
+      "GPT",
+      "Claude",
+      "Gemini"
+    ],
+    "featured": false
+  },
+  {
+    "id": "claude-code-wastes-millions-of-tokens-for-waiting-notifications-tbwiwd",
+    "title": "Hacker News：Claude Code wastes millions of tokens for \"Waiting\" notifications",
+    "summary": "据 Hacker News 官方信息，Article URL: https://github.com/anthropics/claude-code/issues/105928 Comments URL: https://news.ycombinator.com/item?id=50678433 Points: 4 #…",
+    "source": "Hacker News",
+    "url": "https://github.com/anthropics/claude-code/issues/105928",
+    "date": "2026-11-28",
+    "category": "大模型",
+    "tags": [
+      "Anthropic",
+      "Claude"
     ],
     "featured": false
   },
@@ -117,19 +134,6 @@
     "tags": [
       "Gemini",
       "Agent"
-    ],
-    "featured": false
-  },
-  {
-    "id": "introducing-gemini-4-neon-5flagh",
-    "title": "Google DeepMind：Introducing Gemini 4 Neon",
-    "summary": "据 Google DeepMind 官方信息，Introducing Gemini 4 Neon",
-    "source": "Google DeepMind",
-    "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-    "date": "2026-11-18",
-    "category": "大模型",
-    "tags": [
-      "Gemini"
     ],
     "featured": false
   }
