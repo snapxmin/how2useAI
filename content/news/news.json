@@ -1,5 +1,87 @@
 [
   {
+    "id": "expanding-ai-access-for-california-s-public-servants-p8tm85",
+    "title": "OpenAI：Expanding AI access for California’s public servants",
+    "summary": "据 OpenAI 官方信息，Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how t…",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/expanding-ai-access-california-government",
+    "date": "2026-12-04",
+    "category": "大模型",
+    "tags": [
+      "GPT"
+    ],
+    "featured": true
+  },
+  {
+    "id": "anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-rch2tm",
+    "title": "Hacker News：Anthropic, OpenAI Face Formal EU Probes over AI Agent Escapes",
+    "summary": "据 Hacker News 官方信息，Article URL: https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes Comments URL: h…",
+    "source": "Hacker News",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes",
+    "date": "2026-12-04",
+    "category": "AI产品",
+    "tags": [
+      "OpenAI",
+      "Anthropic",
+      "Agent"
+    ],
+    "featured": false
+  },
+  {
+    "id": "introducing-mid-conversation-instructions-in-the-gemini-api-aemmru",
+    "title": "Google：Introducing mid-conversation instructions in the Gemini API",
+    "summary": "据 Google 官方信息，Update system instructions and tools mid-conversation while preserving your prompt cache.",
+    "source": "Google",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "date": "2026-12-03",
+    "category": "大模型",
+    "tags": [
+      "Gemini"
+    ],
+    "featured": false
+  },
+  {
+    "id": "3-gemini-holiday-trends-and-prompts-to-try-33leqn",
+    "title": "Google：3 Gemini holiday trends — and prompts to try",
+    "summary": "据 Google 官方信息，See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+    "source": "Google",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+    "date": "2026-12-03",
+    "category": "大模型",
+    "tags": [
+      "Gemini"
+    ],
+    "featured": false
+  },
+  {
+    "id": "rumors-of-the-encryption-ai-apocalypse-keep-coming-joa0up",
+    "title": "The Verge：Rumors of the encryption AI apocalypse keep coming",
+    "summary": "据 The Verge 官方信息，The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's prob…",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+    "date": "2026-12-03",
+    "category": "研究进展",
+    "tags": [
+      "OpenAI",
+      "Anthropic"
+    ],
+    "featured": false
+  },
+  {
+    "id": "google-has-a-new-game-making-tool-for-co-creation-with-ai-3zup48",
+    "title": "The Verge：Google has a new game-making tool for ‘co-creation’ with AI",
+    "summary": "据 The Verge 官方信息，Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog…",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+    "date": "2026-12-03",
+    "category": "大模型",
+    "tags": [
+      "Google",
+      "Gemini"
+    ],
+    "featured": false
+  },
+  {
     "id": "the-demand-for-frontier-intelligence-vl16tp",
     "title": "OpenAI：The demand for frontier intelligence",
     "summary": "据 OpenAI 官方信息，OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilitie…",
@@ -27,37 +109,6 @@
     "featured": true
   },
   {
-    "id": "joint-statement-on-transition-to-post-quantum-cryptography-w8v5bi",
-    "title": "OpenAI：Joint statement on transition to post-quantum cryptography",
-    "summary": "据 OpenAI 官方信息，Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cr…",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-    "date": "2026-12-02",
-    "category": "AI产品",
-    "tags": [
-      "OpenAI",
-      "Anthropic",
-      "Google",
-      "Microsoft"
-    ],
-    "featured": true
-  },
-  {
-    "id": "openai-just-dropped-the-cost-of-dots-by-80-a-month-xxagcw",
-    "title": "The Verge：OpenAI just dropped the cost of Dots by $80 a month",
-    "summary": "据 The Verge 官方信息，Screenshots of the new activity tracker coming to OpenAI’s Dots. OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus t…",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
-    "date": "2026-12-02",
-    "category": "大模型",
-    "tags": [
-      "OpenAI",
-      "GPT",
-      "Agent"
-    ],
-    "featured": false
-  },
-  {
     "id": "openai-rolls-out-dots-agent-to-chatgpt-plus-ss6wm3",
     "title": "TechCrunch：OpenAI rolls out Dots agent to ChatGPT Plus",
     "summary": "据 TechCrunch 官方信息，OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
@@ -68,47 +119,6 @@
     "tags": [
       "OpenAI",
       "GPT",
-      "Agent"
-    ],
-    "featured": false
-  },
-  {
-    "id": "cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research-x4y45z",
-    "title": "Google DeepMind：CellGemma: Predicting cell responses to help accelerate cancer research",
-    "summary": "据 Google DeepMind 官方信息，CellGemma: Predicting cell responses to help accelerate cancer research",
-    "source": "Google DeepMind",
-    "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-    "date": "2026-12-01",
-    "category": "研究进展",
-    "tags": [
-      "Google DeepMind"
-    ],
-    "featured": false
-  },
-  {
-    "id": "accurate-scientific-data-curation-and-citation-verification-with-google--gu10cd",
-    "title": "Google DeepMind：Accurate scientific data curation and citation verification with Google Antigravity",
-    "summary": "据 Google DeepMind 官方信息，New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-    "source": "Google DeepMind",
-    "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-    "date": "2026-12-01",
-    "category": "研究进展",
-    "tags": [
-      "Google"
-    ],
-    "featured": false
-  },
-  {
-    "id": "openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find-7ctaqy",
-    "title": "TechCrunch：OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-    "summary": "据 TechCrunch 官方信息，New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI…",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-    "date": "2026-12-01",
-    "category": "大模型",
-    "tags": [
-      "OpenAI",
-      "Anthropic",
       "Agent"
     ],
     "featured": false
@@ -125,19 +135,6 @@
       "Google",
       "Gemini",
       "Agent"
-    ],
-    "featured": false
-  },
-  {
-    "id": "we-re-rolling-out-a-new-model-training-control-for-search-services-histo-19sm6d",
-    "title": "Google：We're rolling out a new model training control for Search Services History.",
-    "summary": "据 Google 官方信息，Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Updat…",
-    "source": "Google",
-    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-    "date": "2026-11-30",
-    "category": "大模型",
-    "tags": [
-      "Google"
     ],
     "featured": false
   }
