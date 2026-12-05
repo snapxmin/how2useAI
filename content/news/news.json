@@ -1,5 +1,48 @@
 [
   {
+    "id": "joint-statement-from-openai-and-anthropic-on-recent-advances-in-cryptogr-azblcf",
+    "title": "OpenAI：Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "summary": "据 OpenAI 官方信息，OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which …",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "date": "2026-12-05",
+    "category": "行业动态",
+    "tags": [
+      "OpenAI",
+      "Anthropic"
+    ],
+    "featured": true
+  },
+  {
+    "id": "how-to-train-your-robot-with-odyssey-ceo-oliver-cameron-mb1bil",
+    "title": "The Verge：How to train your robot, with Odyssey CEO Oliver Cameron",
+    "summary": "据 The Verge 官方信息，We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, …",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+    "date": "2026-12-05",
+    "category": "大模型",
+    "tags": [
+      "OpenAI",
+      "Anthropic",
+      "Google",
+      "Meta"
+    ],
+    "featured": true
+  },
+  {
+    "id": "openai-s-annualized-revenue-reportedly-hovers-at-50b-1v5z0q",
+    "title": "TechCrunch：OpenAI’s annualized revenue reportedly hovers at $50B",
+    "summary": "据 TechCrunch 官方信息，Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad …",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+    "date": "2026-12-05",
+    "category": "大模型",
+    "tags": [
+      "OpenAI"
+    ],
+    "featured": false
+  },
+  {
     "id": "expanding-ai-access-for-california-s-public-servants-p8tm85",
     "title": "OpenAI：Expanding AI access for California’s public servants",
     "summary": "据 OpenAI 官方信息，Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how t…",
@@ -11,21 +54,6 @@
       "GPT"
     ],
     "featured": true
-  },
-  {
-    "id": "anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-rch2tm",
-    "title": "Hacker News：Anthropic, OpenAI Face Formal EU Probes over AI Agent Escapes",
-    "summary": "据 Hacker News 官方信息，Article URL: https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes Comments URL: h…",
-    "source": "Hacker News",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes",
-    "date": "2026-12-04",
-    "category": "AI产品",
-    "tags": [
-      "OpenAI",
-      "Anthropic",
-      "Agent"
-    ],
-    "featured": false
   },
   {
     "id": "introducing-mid-conversation-instructions-in-the-gemini-api-aemmru",
@@ -91,35 +119,6 @@
     "category": "大模型",
     "tags": [
       "OpenAI"
-    ],
-    "featured": true
-  },
-  {
-    "id": "openai-and-salesforce-expand-partnership-to-bring-salesforce-workflows-t-wnmp9o",
-    "title": "OpenAI：OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-    "summary": "据 OpenAI 官方信息，OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the u…",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-    "date": "2026-12-02",
-    "category": "大模型",
-    "tags": [
-      "OpenAI",
-      "GPT"
-    ],
-    "featured": true
-  },
-  {
-    "id": "openai-rolls-out-dots-agent-to-chatgpt-plus-ss6wm3",
-    "title": "TechCrunch：OpenAI rolls out Dots agent to ChatGPT Plus",
-    "summary": "据 TechCrunch 官方信息，OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-    "date": "2026-12-02",
-    "category": "大模型",
-    "tags": [
-      "OpenAI",
-      "GPT",
-      "Agent"
     ],
     "featured": false
   },
