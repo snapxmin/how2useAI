@@ -30,6 +30,34 @@
     "featured": true
   },
   {
+    "id": "openai-and-anthropic-found-weaknesses-in-internet-cryptography-2hmiqq",
+    "title": "The Verge：OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+    "summary": "据 The Verge 官方信息，OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet…",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+    "date": "2026-12-05",
+    "category": "大模型",
+    "tags": [
+      "OpenAI",
+      "Anthropic"
+    ],
+    "featured": false
+  },
+  {
+    "id": "openai-and-anthropic-say-newfound-cryptography-vulnerabilities-aren-t-an-muximu",
+    "title": "TechCrunch：OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "summary": "据 TechCrunch 官方信息，OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "date": "2026-12-05",
+    "category": "AI产品",
+    "tags": [
+      "OpenAI",
+      "Anthropic"
+    ],
+    "featured": false
+  },
+  {
     "id": "openai-s-annualized-revenue-reportedly-hovers-at-50b-1v5z0q",
     "title": "TechCrunch：OpenAI’s annualized revenue reportedly hovers at $50B",
     "summary": "据 TechCrunch 官方信息，Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad …",
@@ -41,19 +69,6 @@
       "OpenAI"
     ],
     "featured": false
-  },
-  {
-    "id": "expanding-ai-access-for-california-s-public-servants-p8tm85",
-    "title": "OpenAI：Expanding AI access for California’s public servants",
-    "summary": "据 OpenAI 官方信息，Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how t…",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/expanding-ai-access-california-government",
-    "date": "2026-12-04",
-    "category": "大模型",
-    "tags": [
-      "GPT"
-    ],
-    "featured": true
   },
   {
     "id": "introducing-mid-conversation-instructions-in-the-gemini-api-aemmru",
@@ -82,34 +97,6 @@
     "featured": false
   },
   {
-    "id": "rumors-of-the-encryption-ai-apocalypse-keep-coming-joa0up",
-    "title": "The Verge：Rumors of the encryption AI apocalypse keep coming",
-    "summary": "据 The Verge 官方信息，The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's prob…",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-    "date": "2026-12-03",
-    "category": "研究进展",
-    "tags": [
-      "OpenAI",
-      "Anthropic"
-    ],
-    "featured": false
-  },
-  {
-    "id": "google-has-a-new-game-making-tool-for-co-creation-with-ai-3zup48",
-    "title": "The Verge：Google has a new game-making tool for ‘co-creation’ with AI",
-    "summary": "据 The Verge 官方信息，Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog…",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-    "date": "2026-12-03",
-    "category": "大模型",
-    "tags": [
-      "Google",
-      "Gemini"
-    ],
-    "featured": false
-  },
-  {
     "id": "the-demand-for-frontier-intelligence-vl16tp",
     "title": "OpenAI：The demand for frontier intelligence",
     "summary": "据 OpenAI 官方信息，OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilitie…",
@@ -119,6 +106,20 @@
     "category": "大模型",
     "tags": [
       "OpenAI"
+    ],
+    "featured": true
+  },
+  {
+    "id": "openai-and-salesforce-expand-partnership-to-bring-salesforce-workflows-t-wnmp9o",
+    "title": "OpenAI：OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+    "summary": "据 OpenAI 官方信息，OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the u…",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+    "date": "2026-12-02",
+    "category": "大模型",
+    "tags": [
+      "OpenAI",
+      "GPT"
     ],
     "featured": false
   },
