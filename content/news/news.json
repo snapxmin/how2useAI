@@ -1,5 +1,60 @@
 [
   {
+    "id": "join-google-and-kaggle-s-new-ai-evaluation-intensive-yrnujq",
+    "title": "Google：Join Google and Kaggle’s new AI Evaluation Intensive",
+    "summary": "据 Google 官方信息，Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+    "source": "Google",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+    "date": "2026-12-07",
+    "category": "AI产品",
+    "tags": [
+      "Google"
+    ],
+    "featured": true
+  },
+  {
+    "id": "openai-seeks-to-dismiss-school-shooting-lawsuits-as-judge-rejects-bid-to-tqysk3",
+    "title": "TechCrunch：OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+    "summary": "据 TechCrunch 官方信息，OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid…",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+    "date": "2026-12-07",
+    "category": "大模型",
+    "tags": [
+      "OpenAI",
+      "GPT"
+    ],
+    "featured": false
+  },
+  {
+    "id": "cohere-updates-its-open-source-transcription-model-launches-a-nano-versi-gb9r1e",
+    "title": "TechCrunch：Cohere updates its open source transcription model, launches a nano version",
+    "summary": "据 TechCrunch 官方信息，Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+    "date": "2026-12-07",
+    "category": "大模型",
+    "tags": [
+      "TechCrunch"
+    ],
+    "featured": false
+  },
+  {
+    "id": "nvidia-microsoft-and-openai-team-up-to-connect-ai-agents-2hul8t",
+    "title": "The Verge：Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+    "summary": "据 The Verge 官方信息，OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by B…",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+    "date": "2026-12-07",
+    "category": "AI产品",
+    "tags": [
+      "OpenAI",
+      "Microsoft",
+      "Agent"
+    ],
+    "featured": false
+  },
+  {
     "id": "joint-statement-from-openai-and-anthropic-on-recent-advances-in-cryptogr-azblcf",
     "title": "OpenAI：Joint statement from OpenAI and Anthropic on recent advances in cryptography",
     "summary": "据 OpenAI 官方信息，OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which …",
@@ -30,43 +85,15 @@
     "featured": true
   },
   {
-    "id": "openai-and-anthropic-found-weaknesses-in-internet-cryptography-2hmiqq",
-    "title": "The Verge：OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-    "summary": "据 The Verge 官方信息，OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet…",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-    "date": "2026-12-05",
+    "id": "expanding-ai-access-for-california-s-public-servants-p8tm85",
+    "title": "OpenAI：Expanding AI access for California’s public servants",
+    "summary": "据 OpenAI 官方信息，Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how t…",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/expanding-ai-access-california-government",
+    "date": "2026-12-04",
     "category": "大模型",
     "tags": [
-      "OpenAI",
-      "Anthropic"
-    ],
-    "featured": false
-  },
-  {
-    "id": "openai-and-anthropic-say-newfound-cryptography-vulnerabilities-aren-t-an-muximu",
-    "title": "TechCrunch：OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-    "summary": "据 TechCrunch 官方信息，OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-    "date": "2026-12-05",
-    "category": "AI产品",
-    "tags": [
-      "OpenAI",
-      "Anthropic"
-    ],
-    "featured": false
-  },
-  {
-    "id": "openai-s-annualized-revenue-reportedly-hovers-at-50b-1v5z0q",
-    "title": "TechCrunch：OpenAI’s annualized revenue reportedly hovers at $50B",
-    "summary": "据 TechCrunch 官方信息，Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad …",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-    "date": "2026-12-05",
-    "category": "大模型",
-    "tags": [
-      "OpenAI"
+      "GPT"
     ],
     "featured": false
   },
@@ -106,35 +133,6 @@
     "category": "大模型",
     "tags": [
       "OpenAI"
-    ],
-    "featured": true
-  },
-  {
-    "id": "openai-and-salesforce-expand-partnership-to-bring-salesforce-workflows-t-wnmp9o",
-    "title": "OpenAI：OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-    "summary": "据 OpenAI 官方信息，OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the u…",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-    "date": "2026-12-02",
-    "category": "大模型",
-    "tags": [
-      "OpenAI",
-      "GPT"
-    ],
-    "featured": false
-  },
-  {
-    "id": "how-agents-are-reshaping-software-engineering-vpj3o9",
-    "title": "Google：How agents are reshaping software engineering",
-    "summary": "据 Google 官方信息，Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
-    "source": "Google",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-    "date": "2026-11-30",
-    "category": "大模型",
-    "tags": [
-      "Google",
-      "Gemini",
-      "Agent"
     ],
     "featured": false
   }
