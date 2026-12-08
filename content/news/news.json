@@ -1,5 +1,126 @@
 [
   {
+    "id": "millennium-expands-access-to-openai-models-and-expertise-ez26z6",
+    "title": "OpenAI：Millennium expands access to OpenAI models and expertise",
+    "summary": "据 OpenAI 官方信息，Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment …",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/millennium-expands-openai-access",
+    "date": "2026-12-08",
+    "category": "大模型",
+    "tags": [
+      "OpenAI",
+      "GPT"
+    ],
+    "featured": true
+  },
+  {
+    "id": "scaling-a-coordinated-response-to-critical-vulnerabilities-fxevro",
+    "title": "OpenAI：Scaling a coordinated response to critical vulnerabilities",
+    "summary": "据 OpenAI 官方信息，Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches ar…",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/vulnerability-response-with-ai",
+    "date": "2026-12-08",
+    "category": "AI产品",
+    "tags": [
+      "OpenAI"
+    ],
+    "featured": true
+  },
+  {
+    "id": "perplexity-builds-and-secures-ai-search-with-codex-and-daybreak-1g47f4",
+    "title": "OpenAI：Perplexity builds and secures AI search with Codex and Daybreak",
+    "summary": "据 OpenAI 官方信息，See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+    "source": "OpenAI",
+    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "date": "2026-12-08",
+    "category": "大模型",
+    "tags": [
+      "GPT"
+    ],
+    "featured": true
+  },
+  {
+    "id": "create-and-edit-images-in-search-with-nano-banana-3-our-best-image-model-da3b83",
+    "title": "Google：Create and edit images in Search with Nano Banana 3, our best image model yet.",
+    "summary": "据 Google 官方信息，Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+    "source": "Google",
+    "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+    "date": "2026-12-08",
+    "category": "大模型",
+    "tags": [
+      "Google"
+    ],
+    "featured": false
+  },
+  {
+    "id": "see-what-worked-in-2026-before-you-plan-2027-with-ask-advisor-in-google--q71tay",
+    "title": "Google：See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+    "summary": "据 Google 官方信息，Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+    "source": "Google",
+    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+    "date": "2026-12-08",
+    "category": "大模型",
+    "tags": [
+      "Google",
+      "Gemini"
+    ],
+    "featured": false
+  },
+  {
+    "id": "nano-banana-3-brings-precise-creative-control-to-your-images-9880qq",
+    "title": "Google DeepMind：Nano Banana 3 brings precise creative control to your images",
+    "summary": "据 Google DeepMind 官方信息，Nano Banana 3 brings precise creative control to your images",
+    "source": "Google DeepMind",
+    "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+    "date": "2026-12-08",
+    "category": "行业动态",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "featured": false
+  },
+  {
+    "id": "anthropic-blocks-claude-from-cybersecurity-research-that-could-crack-enc-jbxcbc",
+    "title": "The Verge：Anthropic blocks Claude from cybersecurity research that could crack encryption",
+    "summary": "据 The Verge 官方信息，Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its ann…",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+    "date": "2026-12-08",
+    "category": "大模型",
+    "tags": [
+      "Anthropic",
+      "Claude"
+    ],
+    "featured": false
+  },
+  {
+    "id": "anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used--ecvpof",
+    "title": "TechCrunch：Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+    "summary": "据 TechCrunch 官方信息，Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+    "date": "2026-12-08",
+    "category": "大模型",
+    "tags": [
+      "Anthropic",
+      "Claude"
+    ],
+    "featured": false
+  },
+  {
+    "id": "nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives-8e41me",
+    "title": "TechCrunch：Nori launches an AI agent to help families manage their everyday lives",
+    "summary": "据 TechCrunch 官方信息，SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+    "date": "2026-12-08",
+    "category": "AI产品",
+    "tags": [
+      "Agent"
+    ],
+    "featured": false
+  },
+  {
     "id": "join-google-and-kaggle-s-new-ai-evaluation-intensive-yrnujq",
     "title": "Google：Join Google and Kaggle’s new AI Evaluation Intensive",
     "summary": "据 Google 官方信息，Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
@@ -9,130 +130,6 @@
     "category": "AI产品",
     "tags": [
       "Google"
-    ],
-    "featured": true
-  },
-  {
-    "id": "openai-seeks-to-dismiss-school-shooting-lawsuits-as-judge-rejects-bid-to-tqysk3",
-    "title": "TechCrunch：OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-    "summary": "据 TechCrunch 官方信息，OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid…",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-    "date": "2026-12-07",
-    "category": "大模型",
-    "tags": [
-      "OpenAI",
-      "GPT"
-    ],
-    "featured": false
-  },
-  {
-    "id": "cohere-updates-its-open-source-transcription-model-launches-a-nano-versi-gb9r1e",
-    "title": "TechCrunch：Cohere updates its open source transcription model, launches a nano version",
-    "summary": "据 TechCrunch 官方信息，Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-    "date": "2026-12-07",
-    "category": "大模型",
-    "tags": [
-      "TechCrunch"
-    ],
-    "featured": false
-  },
-  {
-    "id": "nvidia-microsoft-and-openai-team-up-to-connect-ai-agents-2hul8t",
-    "title": "The Verge：Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-    "summary": "据 The Verge 官方信息，OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by B…",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-    "date": "2026-12-07",
-    "category": "AI产品",
-    "tags": [
-      "OpenAI",
-      "Microsoft",
-      "Agent"
-    ],
-    "featured": false
-  },
-  {
-    "id": "joint-statement-from-openai-and-anthropic-on-recent-advances-in-cryptogr-azblcf",
-    "title": "OpenAI：Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-    "summary": "据 OpenAI 官方信息，OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which …",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-    "date": "2026-12-05",
-    "category": "行业动态",
-    "tags": [
-      "OpenAI",
-      "Anthropic"
-    ],
-    "featured": true
-  },
-  {
-    "id": "how-to-train-your-robot-with-odyssey-ceo-oliver-cameron-mb1bil",
-    "title": "The Verge：How to train your robot, with Odyssey CEO Oliver Cameron",
-    "summary": "据 The Verge 官方信息，We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, …",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-    "date": "2026-12-05",
-    "category": "大模型",
-    "tags": [
-      "OpenAI",
-      "Anthropic",
-      "Google",
-      "Meta"
-    ],
-    "featured": true
-  },
-  {
-    "id": "expanding-ai-access-for-california-s-public-servants-p8tm85",
-    "title": "OpenAI：Expanding AI access for California’s public servants",
-    "summary": "据 OpenAI 官方信息，Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how t…",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/expanding-ai-access-california-government",
-    "date": "2026-12-04",
-    "category": "大模型",
-    "tags": [
-      "GPT"
-    ],
-    "featured": false
-  },
-  {
-    "id": "introducing-mid-conversation-instructions-in-the-gemini-api-aemmru",
-    "title": "Google：Introducing mid-conversation instructions in the Gemini API",
-    "summary": "据 Google 官方信息，Update system instructions and tools mid-conversation while preserving your prompt cache.",
-    "source": "Google",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-    "date": "2026-12-03",
-    "category": "大模型",
-    "tags": [
-      "Gemini"
-    ],
-    "featured": false
-  },
-  {
-    "id": "3-gemini-holiday-trends-and-prompts-to-try-33leqn",
-    "title": "Google：3 Gemini holiday trends — and prompts to try",
-    "summary": "据 Google 官方信息，See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
-    "source": "Google",
-    "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-    "date": "2026-12-03",
-    "category": "大模型",
-    "tags": [
-      "Gemini"
-    ],
-    "featured": false
-  },
-  {
-    "id": "the-demand-for-frontier-intelligence-vl16tp",
-    "title": "OpenAI：The demand for frontier intelligence",
-    "summary": "据 OpenAI 官方信息，OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilitie…",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-    "date": "2026-12-02",
-    "category": "大模型",
-    "tags": [
-      "OpenAI"
     ],
     "featured": false
   }
