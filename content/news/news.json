@@ -1,5 +1,102 @@
 [
   {
+    "id": "reconstructing-molecular-structures-with-ai-nk8dje",
+    "title": "OpenAI：Reconstructing molecular structures with AI",
+    "summary": "据 OpenAI 官方信息，OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler mo…",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "date": "2026-12-10",
+    "category": "大模型",
+    "tags": [
+      "OpenAI",
+      "GPT"
+    ],
+    "featured": true
+  },
+  {
+    "id": "new-updates-to-synthid-detector-giq6zt",
+    "title": "Google：New updates to SynthID Detector",
+    "summary": "据 Google 官方信息，Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+    "source": "Google",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+    "date": "2026-12-10",
+    "category": "AI产品",
+    "tags": [
+      "Google"
+    ],
+    "featured": false
+  },
+  {
+    "id": "meet-the-man-who-designed-anthropic-s-wild-corporate-structure-cvnnbf",
+    "title": "The Verge：Meet the man who designed Anthropic’s wild corporate structure",
+    "summary": "据 The Verge 官方信息，Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which f…",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+    "date": "2026-12-10",
+    "category": "大模型",
+    "tags": [
+      "OpenAI",
+      "Anthropic",
+      "Google",
+      "Meta"
+    ],
+    "featured": false
+  },
+  {
+    "id": "playground-is-expanding-to-more-countries-and-languages-around-the-world-imav50",
+    "title": "Google：Playground is expanding to more countries and languages around the world.",
+    "summary": "据 Google 官方信息，Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+    "source": "Google",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+    "date": "2026-12-10",
+    "category": "行业动态",
+    "tags": [
+      "Google"
+    ],
+    "featured": false
+  },
+  {
+    "id": "accurate-robust-transcription-for-real-world-audio-o17m53",
+    "title": "Google DeepMind：Accurate, robust transcription for real-world audio",
+    "summary": "据 Google DeepMind 官方信息，Accurate, robust transcription for real-world audio",
+    "source": "Google DeepMind",
+    "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+    "date": "2026-12-10",
+    "category": "行业动态",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "featured": false
+  },
+  {
+    "id": "alphafold-kinome-mapping-the-internal-wiring-of-the-cell-jbl9xd",
+    "title": "Google DeepMind：AlphaFold Kinome: Mapping the internal wiring of the cell",
+    "summary": "据 Google DeepMind 官方信息，AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+    "source": "Google DeepMind",
+    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "date": "2026-12-10",
+    "category": "AI产品",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "featured": false
+  },
+  {
+    "id": "the-homeview-8217-s-first-big-update-lets-you-chat-with-ai-assistants-li-8ju7mu",
+    "title": "The Verge：The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+    "summary": "据 The Verge 官方信息，Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, w…",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+    "date": "2026-12-10",
+    "category": "大模型",
+    "tags": [
+      "GPT",
+      "Claude",
+      "Gemini"
+    ],
+    "featured": false
+  },
+  {
     "id": "how-much-water-and-electricity-does-ai-use-1unlp",
     "title": "OpenAI：How much water and electricity does AI use?",
     "summary": "据 OpenAI 官方信息，New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limit…",
@@ -8,20 +105,6 @@
     "date": "2026-12-09",
     "category": "大模型",
     "tags": [
-      "GPT"
-    ],
-    "featured": true
-  },
-  {
-    "id": "openai-and-moonshot-partner-to-introduce-earlier-interventions-to-help-p-6w0q96",
-    "title": "OpenAI：OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-    "summary": "据 OpenAI 官方信息，Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violen…",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-    "date": "2026-12-09",
-    "category": "大模型",
-    "tags": [
-      "OpenAI",
       "GPT"
     ],
     "featured": true
@@ -42,33 +125,6 @@
     "featured": false
   },
   {
-    "id": "former-product-chief-at-x-launches-trust-infrastructure-startup-called-f-1x3r2k",
-    "title": "TechCrunch：Former product chief at X launches trust infrastructure startup called Foil",
-    "summary": "据 TechCrunch 官方信息，A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the …",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-    "date": "2026-12-09",
-    "category": "AI产品",
-    "tags": [
-      "Agent"
-    ],
-    "featured": false
-  },
-  {
-    "id": "claude-s-new-explore-page-will-let-you-find-artifacts-created-by-your-co-jkmqhz",
-    "title": "TechCrunch：Claude’s new explore page will let you find artifacts created by your colleagues",
-    "summary": "据 TechCrunch 官方信息，Anthropic is also releasing a curated page of public artifacts.",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-    "date": "2026-12-09",
-    "category": "大模型",
-    "tags": [
-      "Anthropic",
-      "Claude"
-    ],
-    "featured": false
-  },
-  {
     "id": "millennium-expands-access-to-openai-models-and-expertise-ez26z6",
     "title": "OpenAI：Millennium expands access to OpenAI models and expertise",
     "summary": "据 OpenAI 官方信息，Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment …",
@@ -81,59 +137,5 @@
       "GPT"
     ],
     "featured": true
-  },
-  {
-    "id": "create-and-edit-images-in-search-with-nano-banana-3-our-best-image-model-da3b83",
-    "title": "Google：Create and edit images in Search with Nano Banana 3, our best image model yet.",
-    "summary": "据 Google 官方信息，Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-    "source": "Google",
-    "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-    "date": "2026-12-08",
-    "category": "大模型",
-    "tags": [
-      "Google"
-    ],
-    "featured": false
-  },
-  {
-    "id": "see-what-worked-in-2026-before-you-plan-2027-with-ask-advisor-in-google--q71tay",
-    "title": "Google：See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-    "summary": "据 Google 官方信息，Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-    "source": "Google",
-    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-    "date": "2026-12-08",
-    "category": "大模型",
-    "tags": [
-      "Google",
-      "Gemini"
-    ],
-    "featured": false
-  },
-  {
-    "id": "nano-banana-3-brings-precise-creative-control-to-your-images-9880qq",
-    "title": "Google DeepMind：Nano Banana 3 brings precise creative control to your images",
-    "summary": "据 Google DeepMind 官方信息，Nano Banana 3 brings precise creative control to your images",
-    "source": "Google DeepMind",
-    "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-    "date": "2026-12-08",
-    "category": "行业动态",
-    "tags": [
-      "Google DeepMind"
-    ],
-    "featured": false
-  },
-  {
-    "id": "anthropic-blocks-claude-from-cybersecurity-research-that-could-crack-enc-jbxcbc",
-    "title": "The Verge：Anthropic blocks Claude from cybersecurity research that could crack encryption",
-    "summary": "据 The Verge 官方信息，Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its ann…",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-    "date": "2026-12-08",
-    "category": "大模型",
-    "tags": [
-      "Anthropic",
-      "Claude"
-    ],
-    "featured": false
   }
 ]
