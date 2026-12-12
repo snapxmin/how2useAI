@@ -1,5 +1,31 @@
 [
   {
+    "id": "introducing-gpt-6-3-astra-9a6cmt",
+    "title": "OpenAI：Introducing GPT‑6.3 Astra",
+    "summary": "据 OpenAI 官方信息，We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "date": "2026-12-11",
+    "category": "大模型",
+    "tags": [
+      "GPT"
+    ],
+    "featured": true
+  },
+  {
+    "id": "easing-power-grid-congestion-37kwmq",
+    "title": "Google DeepMind：Easing power grid congestion",
+    "summary": "据 Google DeepMind 官方信息，CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+    "source": "Google DeepMind",
+    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+    "date": "2026-12-11",
+    "category": "行业动态",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "featured": false
+  },
+  {
     "id": "reconstructing-molecular-structures-with-ai-nk8dje",
     "title": "OpenAI：Reconstructing molecular structures with AI",
     "summary": "据 OpenAI 官方信息，OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler mo…",
@@ -23,22 +49,6 @@
     "category": "AI产品",
     "tags": [
       "Google"
-    ],
-    "featured": false
-  },
-  {
-    "id": "meet-the-man-who-designed-anthropic-s-wild-corporate-structure-cvnnbf",
-    "title": "The Verge：Meet the man who designed Anthropic’s wild corporate structure",
-    "summary": "据 The Verge 官方信息，Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which f…",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
-    "date": "2026-12-10",
-    "category": "大模型",
-    "tags": [
-      "OpenAI",
-      "Anthropic",
-      "Google",
-      "Meta"
     ],
     "featured": false
   },
@@ -123,19 +133,5 @@
       "Agent"
     ],
     "featured": false
-  },
-  {
-    "id": "millennium-expands-access-to-openai-models-and-expertise-ez26z6",
-    "title": "OpenAI：Millennium expands access to OpenAI models and expertise",
-    "summary": "据 OpenAI 官方信息，Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment …",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/millennium-expands-openai-access",
-    "date": "2026-12-08",
-    "category": "大模型",
-    "tags": [
-      "OpenAI",
-      "GPT"
-    ],
-    "featured": true
   }
 ]
