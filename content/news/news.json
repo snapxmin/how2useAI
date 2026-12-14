@@ -1,5 +1,32 @@
 [
   {
+    "id": "ask-hn-what-are-you-working-on-without-ai-december-2026-i6m1ye",
+    "title": "Hacker News：Ask HN: What are you working on without AI? (December 2026)",
+    "summary": "据 Hacker News 官方信息，I understand the battle is lost, but for those uninspired by an enormous list of AI powered hobby projects and new agentic coding platforms,…",
+    "source": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50883203",
+    "date": "2026-12-14",
+    "category": "AI产品",
+    "tags": [
+      "Agent"
+    ],
+    "featured": false
+  },
+  {
+    "id": "claude-users-biggest-request-is-ai-safety-zdqnj7",
+    "title": "TechCrunch：Claude users’ biggest request is AI safety",
+    "summary": "据 TechCrunch 官方信息，Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+    "date": "2026-12-13",
+    "category": "大模型",
+    "tags": [
+      "Anthropic",
+      "Claude"
+    ],
+    "featured": false
+  },
+  {
     "id": "introducing-gpt-6-3-astra-9a6cmt",
     "title": "OpenAI：Introducing GPT‑6.3 Astra",
     "summary": "据 OpenAI 官方信息，We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
@@ -13,15 +40,16 @@
     "featured": true
   },
   {
-    "id": "easing-power-grid-congestion-37kwmq",
-    "title": "Google DeepMind：Easing power grid congestion",
-    "summary": "据 Google DeepMind 官方信息，CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-    "source": "Google DeepMind",
-    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+    "id": "openai-says-gpt-6-3-astra-now-natively-understands-video-and-audio-vvtn7w",
+    "title": "The Verge：OpenAI says GPT-6.3 Astra now natively understands video and audio",
+    "summary": "据 The Verge 官方信息，OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively f…",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
     "date": "2026-12-11",
-    "category": "行业动态",
+    "category": "大模型",
     "tags": [
-      "Google DeepMind"
+      "OpenAI",
+      "GPT"
     ],
     "featured": false
   },
@@ -62,32 +90,6 @@
     "category": "行业动态",
     "tags": [
       "Google"
-    ],
-    "featured": false
-  },
-  {
-    "id": "accurate-robust-transcription-for-real-world-audio-o17m53",
-    "title": "Google DeepMind：Accurate, robust transcription for real-world audio",
-    "summary": "据 Google DeepMind 官方信息，Accurate, robust transcription for real-world audio",
-    "source": "Google DeepMind",
-    "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-    "date": "2026-12-10",
-    "category": "行业动态",
-    "tags": [
-      "Google DeepMind"
-    ],
-    "featured": false
-  },
-  {
-    "id": "alphafold-kinome-mapping-the-internal-wiring-of-the-cell-jbl9xd",
-    "title": "Google DeepMind：AlphaFold Kinome: Mapping the internal wiring of the cell",
-    "summary": "据 Google DeepMind 官方信息，AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-    "source": "Google DeepMind",
-    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-    "date": "2026-12-10",
-    "category": "AI产品",
-    "tags": [
-      "Google DeepMind"
     ],
     "featured": false
   },
