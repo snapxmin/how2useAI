@@ -1,71 +1,74 @@
 [
   {
-    "id": "ask-hn-what-are-you-working-on-without-ai-december-2026-i6m1ye",
-    "title": "Hacker News：Ask HN: What are you working on without AI? (December 2026)",
-    "summary": "据 Hacker News 官方信息，I understand the battle is lost, but for those uninspired by an enormous list of AI powered hobby projects and new agentic coding platforms,…",
-    "source": "Hacker News",
-    "url": "https://news.ycombinator.com/item?id=50883203",
-    "date": "2026-12-14",
-    "category": "AI产品",
-    "tags": [
-      "Agent"
-    ],
-    "featured": false
-  },
-  {
-    "id": "claude-users-biggest-request-is-ai-safety-zdqnj7",
-    "title": "TechCrunch：Claude users’ biggest request is AI safety",
-    "summary": "据 TechCrunch 官方信息，Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-    "date": "2026-12-13",
-    "category": "大模型",
-    "tags": [
-      "Anthropic",
-      "Claude"
-    ],
-    "featured": false
-  },
-  {
-    "id": "introducing-gpt-6-3-astra-9a6cmt",
-    "title": "OpenAI：Introducing GPT‑6.3 Astra",
-    "summary": "据 OpenAI 官方信息，We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-    "date": "2026-12-11",
-    "category": "大模型",
-    "tags": [
-      "GPT"
-    ],
-    "featured": true
-  },
-  {
-    "id": "openai-says-gpt-6-3-astra-now-natively-understands-video-and-audio-vvtn7w",
-    "title": "The Verge：OpenAI says GPT-6.3 Astra now natively understands video and audio",
-    "summary": "据 The Verge 官方信息，OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively f…",
+    "id": "stack-overflow-s-boss-insists-it-isn-t-dying-uuogno",
+    "title": "The Verge：Stack Overflow’s boss insists it isn’t dying",
+    "summary": "据 The Verge 官方信息，Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversa…",
     "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-    "date": "2026-12-11",
+    "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+    "date": "2026-12-14",
     "category": "大模型",
     "tags": [
       "OpenAI",
+      "Anthropic",
+      "Google",
+      "Hugging Face"
+    ],
+    "featured": true
+  },
+  {
+    "id": "openai-and-norad-bring-more-holiday-magic-to-norad-tracks-santa-j9ixyi",
+    "title": "OpenAI：OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "summary": "据 OpenAI 官方信息，Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin o…",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/norad-tracks-santa-2026",
+    "date": "2026-12-14",
+    "category": "行业动态",
+    "tags": [
+      "OpenAI"
+    ],
+    "featured": true
+  },
+  {
+    "id": "meet-skydive-wwc9dl",
+    "title": "OpenAI：Meet Skydive",
+    "summary": "据 OpenAI 官方信息，Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/meet-skydive",
+    "date": "2026-12-14",
+    "category": "大模型",
+    "tags": [
       "GPT"
     ],
     "featured": false
   },
   {
-    "id": "reconstructing-molecular-structures-with-ai-nk8dje",
-    "title": "OpenAI：Reconstructing molecular structures with AI",
-    "summary": "据 OpenAI 官方信息，OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler mo…",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-    "date": "2026-12-10",
+    "id": "openai-claims-chatgpt-will-use-your-computer-faster-than-you-can-with-sk-1a6zhq",
+    "title": "The Verge：OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+    "summary": "据 The Verge 官方信息，OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fractio…",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+    "date": "2026-12-14",
     "category": "大模型",
     "tags": [
       "OpenAI",
-      "GPT"
+      "Anthropic",
+      "Google",
+      "Microsoft"
     ],
-    "featured": true
+    "featured": false
+  },
+  {
+    "id": "easing-power-grid-congestion-37kwmq",
+    "title": "Google DeepMind：Easing power grid congestion",
+    "summary": "据 Google DeepMind 官方信息，CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+    "source": "Google DeepMind",
+    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+    "date": "2026-12-11",
+    "category": "行业动态",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "featured": false
   },
   {
     "id": "new-updates-to-synthid-detector-giq6zt",
@@ -94,17 +97,15 @@
     "featured": false
   },
   {
-    "id": "the-homeview-8217-s-first-big-update-lets-you-chat-with-ai-assistants-li-8ju7mu",
-    "title": "The Verge：The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-    "summary": "据 The Verge 官方信息，Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, w…",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+    "id": "accurate-robust-transcription-for-real-world-audio-o17m53",
+    "title": "Google DeepMind：Accurate, robust transcription for real-world audio",
+    "summary": "据 Google DeepMind 官方信息，Accurate, robust transcription for real-world audio",
+    "source": "Google DeepMind",
+    "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
     "date": "2026-12-10",
-    "category": "大模型",
+    "category": "行业动态",
     "tags": [
-      "GPT",
-      "Claude",
-      "Gemini"
+      "Google DeepMind"
     ],
     "featured": false
   },
