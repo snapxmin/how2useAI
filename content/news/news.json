@@ -1,5 +1,47 @@
 [
   {
+    "id": "how-deutsche-telekom-turns-conversation-into-connection-n5roko",
+    "title": "OpenAI：How Deutsche Telekom turns conversation into connection",
+    "summary": "据 OpenAI 官方信息，Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers an…",
+    "source": "OpenAI",
+    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "date": "2026-12-16",
+    "category": "大模型",
+    "tags": [
+      "OpenAI"
+    ],
+    "featured": true
+  },
+  {
+    "id": "advancing-frontier-cyber-defense-with-gemini-titanium-zbt63r",
+    "title": "Google：Advancing frontier cyber defense with Gemini Titanium",
+    "summary": "据 Google 官方信息，Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+    "source": "Google",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "date": "2026-12-16",
+    "category": "大模型",
+    "tags": [
+      "Gemini"
+    ],
+    "featured": true
+  },
+  {
+    "id": "states-sue-ai-giants-to-halt-ultrahazardous-ai-development-tr1yfw",
+    "title": "The Verge：States sue AI giants to halt ‘ultrahazardous’ AI development",
+    "summary": "据 The Verge 官方信息，Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop…",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+    "date": "2026-12-16",
+    "category": "大模型",
+    "tags": [
+      "OpenAI",
+      "Anthropic",
+      "Google",
+      "Meta"
+    ],
+    "featured": false
+  },
+  {
     "id": "dynamic-weird-machine-programming-3yjy9f",
     "title": "OpenAI：Dynamic Weird Machine Programming",
     "summary": "据 OpenAI 官方信息，OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably explo…",
@@ -11,20 +53,20 @@
       "OpenAI",
       "GPT"
     ],
-    "featured": true
+    "featured": false
   },
   {
-    "id": "ai-use-is-accelerating-so-is-the-gap-between-companies-c1ndru",
-    "title": "OpenAI：AI use is accelerating. So is the gap between companies.",
-    "summary": "据 OpenAI 官方信息，Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for…",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/enterprise-ai-in-2027",
+    "id": "gemini-decision-2-a-frontier-decision-model-7d76b5",
+    "title": "Google DeepMind：Gemini Decision 2: A frontier decision model",
+    "summary": "据 Google DeepMind 官方信息，Gemini Decision 2: A frontier decision model",
+    "source": "Google DeepMind",
+    "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
     "date": "2026-12-15",
-    "category": "AI产品",
+    "category": "大模型",
     "tags": [
-      "Agent"
+      "Gemini"
     ],
-    "featured": true
+    "featured": false
   },
   {
     "id": "a-more-helpful-creative-agent-in-google-flow-x38y0k",
@@ -55,31 +97,15 @@
     "featured": false
   },
   {
-    "id": "how-scientists-really-use-ai-according-to-new-data-ks2ka7",
-    "title": "Google：How scientists really use AI, according to new data",
-    "summary": "据 Google 官方信息，New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
-    "source": "Google",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+    "id": "lyria-4-evolving-music-generation-into-co-production-ldafh5",
+    "title": "Google DeepMind：Lyria 4: Evolving music generation into co-production",
+    "summary": "据 Google DeepMind 官方信息，Lyria 4: Evolving music generation into co-production",
+    "source": "Google DeepMind",
+    "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
     "date": "2026-12-15",
-    "category": "开源",
+    "category": "AI产品",
     "tags": [
-      "Google"
-    ],
-    "featured": false
-  },
-  {
-    "id": "former-microsoft-exec-joe-belfiore-is-back-with-a-new-ai-app-fb3m67",
-    "title": "The Verge：Former Microsoft exec Joe Belfiore is back with a new AI app",
-    "summary": "据 The Verge 官方信息，There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an expe…",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
-    "date": "2026-12-15",
-    "category": "大模型",
-    "tags": [
-      "OpenAI",
-      "Microsoft",
-      "GPT",
-      "Claude"
+      "Google DeepMind"
     ],
     "featured": false
   },
@@ -93,35 +119,6 @@
     "category": "大模型",
     "tags": [
       "OpenAI"
-    ],
-    "featured": false
-  },
-  {
-    "id": "gemini-s-computer-use-is-now-free-on-mac-59kvq8",
-    "title": "The Verge：Gemini’s computer use is now free on Mac",
-    "summary": "据 The Verge 官方信息，Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS …",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-    "date": "2026-12-15",
-    "category": "大模型",
-    "tags": [
-      "Google",
-      "Gemini"
-    ],
-    "featured": false
-  },
-  {
-    "id": "the-new-york-times-reaches-ai-licensing-deal-with-google-o7o1mm",
-    "title": "The Verge：The New York Times reaches AI licensing deal with Google",
-    "summary": "据 The Verge 官方信息，The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, G…",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-    "date": "2026-12-15",
-    "category": "大模型",
-    "tags": [
-      "OpenAI",
-      "Google",
-      "Microsoft"
     ],
     "featured": false
   },
