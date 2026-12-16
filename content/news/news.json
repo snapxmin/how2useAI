@@ -1,111 +1,127 @@
 [
   {
-    "id": "stack-overflow-s-boss-insists-it-isn-t-dying-uuogno",
-    "title": "The Verge：Stack Overflow’s boss insists it isn’t dying",
-    "summary": "据 The Verge 官方信息，Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversa…",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
-    "date": "2026-12-14",
+    "id": "dynamic-weird-machine-programming-3yjy9f",
+    "title": "OpenAI：Dynamic Weird Machine Programming",
+    "summary": "据 OpenAI 官方信息，OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably explo…",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "date": "2026-12-15",
     "category": "大模型",
     "tags": [
       "OpenAI",
-      "Anthropic",
-      "Google",
-      "Hugging Face"
+      "GPT"
     ],
     "featured": true
   },
   {
-    "id": "openai-and-norad-bring-more-holiday-magic-to-norad-tracks-santa-j9ixyi",
-    "title": "OpenAI：OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-    "summary": "据 OpenAI 官方信息，Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin o…",
+    "id": "ai-use-is-accelerating-so-is-the-gap-between-companies-c1ndru",
+    "title": "OpenAI：AI use is accelerating. So is the gap between companies.",
+    "summary": "据 OpenAI 官方信息，Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for…",
     "source": "OpenAI",
-    "url": "https://openai.com/index/norad-tracks-santa-2026",
-    "date": "2026-12-14",
-    "category": "行业动态",
+    "url": "https://openai.com/index/enterprise-ai-in-2027",
+    "date": "2026-12-15",
+    "category": "AI产品",
+    "tags": [
+      "Agent"
+    ],
+    "featured": true
+  },
+  {
+    "id": "a-more-helpful-creative-agent-in-google-flow-x38y0k",
+    "title": "Google：A more helpful creative agent in Google Flow",
+    "summary": "据 Google 官方信息，Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+    "source": "Google",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+    "date": "2026-12-15",
+    "category": "AI产品",
+    "tags": [
+      "Google",
+      "Agent"
+    ],
+    "featured": false
+  },
+  {
+    "id": "how-gemini-4-is-helping-scientists-accelerate-their-research-1yflw9",
+    "title": "Google：How Gemini 4 is helping scientists accelerate their research",
+    "summary": "据 Google 官方信息，See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+    "source": "Google",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+    "date": "2026-12-15",
+    "category": "大模型",
+    "tags": [
+      "Google",
+      "Gemini"
+    ],
+    "featured": false
+  },
+  {
+    "id": "how-scientists-really-use-ai-according-to-new-data-ks2ka7",
+    "title": "Google：How scientists really use AI, according to new data",
+    "summary": "据 Google 官方信息，New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+    "source": "Google",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+    "date": "2026-12-15",
+    "category": "开源",
+    "tags": [
+      "Google"
+    ],
+    "featured": false
+  },
+  {
+    "id": "former-microsoft-exec-joe-belfiore-is-back-with-a-new-ai-app-fb3m67",
+    "title": "The Verge：Former Microsoft exec Joe Belfiore is back with a new AI app",
+    "summary": "据 The Verge 官方信息，There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an expe…",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+    "date": "2026-12-15",
+    "category": "大模型",
+    "tags": [
+      "OpenAI",
+      "Microsoft",
+      "GPT",
+      "Claude"
+    ],
+    "featured": false
+  },
+  {
+    "id": "goodfire-one-of-openai-s-safety-auditors-raises-200m-at-2-1b-valuation-tuw8m7",
+    "title": "TechCrunch：Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+    "summary": "据 TechCrunch 官方信息，Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it…",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+    "date": "2026-12-15",
+    "category": "大模型",
     "tags": [
       "OpenAI"
     ],
-    "featured": true
+    "featured": false
   },
   {
-    "id": "meet-skydive-wwc9dl",
-    "title": "OpenAI：Meet Skydive",
-    "summary": "据 OpenAI 官方信息，Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/meet-skydive",
-    "date": "2026-12-14",
+    "id": "gemini-s-computer-use-is-now-free-on-mac-59kvq8",
+    "title": "The Verge：Gemini’s computer use is now free on Mac",
+    "summary": "据 The Verge 官方信息，Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS …",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+    "date": "2026-12-15",
     "category": "大模型",
     "tags": [
-      "GPT"
+      "Google",
+      "Gemini"
     ],
     "featured": false
   },
   {
-    "id": "openai-claims-chatgpt-will-use-your-computer-faster-than-you-can-with-sk-1a6zhq",
-    "title": "The Verge：OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-    "summary": "据 The Verge 官方信息，OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fractio…",
+    "id": "the-new-york-times-reaches-ai-licensing-deal-with-google-o7o1mm",
+    "title": "The Verge：The New York Times reaches AI licensing deal with Google",
+    "summary": "据 The Verge 官方信息，The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, G…",
     "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-    "date": "2026-12-14",
+    "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+    "date": "2026-12-15",
     "category": "大模型",
     "tags": [
       "OpenAI",
-      "Anthropic",
       "Google",
       "Microsoft"
-    ],
-    "featured": false
-  },
-  {
-    "id": "easing-power-grid-congestion-37kwmq",
-    "title": "Google DeepMind：Easing power grid congestion",
-    "summary": "据 Google DeepMind 官方信息，CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-    "source": "Google DeepMind",
-    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-    "date": "2026-12-11",
-    "category": "行业动态",
-    "tags": [
-      "Google DeepMind"
-    ],
-    "featured": false
-  },
-  {
-    "id": "new-updates-to-synthid-detector-giq6zt",
-    "title": "Google：New updates to SynthID Detector",
-    "summary": "据 Google 官方信息，Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
-    "source": "Google",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-    "date": "2026-12-10",
-    "category": "AI产品",
-    "tags": [
-      "Google"
-    ],
-    "featured": false
-  },
-  {
-    "id": "playground-is-expanding-to-more-countries-and-languages-around-the-world-imav50",
-    "title": "Google：Playground is expanding to more countries and languages around the world.",
-    "summary": "据 Google 官方信息，Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
-    "source": "Google",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-    "date": "2026-12-10",
-    "category": "行业动态",
-    "tags": [
-      "Google"
-    ],
-    "featured": false
-  },
-  {
-    "id": "accurate-robust-transcription-for-real-world-audio-o17m53",
-    "title": "Google DeepMind：Accurate, robust transcription for real-world audio",
-    "summary": "据 Google DeepMind 官方信息，Accurate, robust transcription for real-world audio",
-    "source": "Google DeepMind",
-    "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-    "date": "2026-12-10",
-    "category": "行业动态",
-    "tags": [
-      "Google DeepMind"
     ],
     "featured": false
   },
@@ -121,20 +137,5 @@
       "GPT"
     ],
     "featured": true
-  },
-  {
-    "id": "try-your-google-ai-ultra-plan-in-eligible-coding-agents-4qqj1x",
-    "title": "Google：Try your Google AI Ultra plan in eligible coding agents",
-    "summary": "据 Google 官方信息，Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
-    "source": "Google",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-    "date": "2026-12-09",
-    "category": "大模型",
-    "tags": [
-      "Google",
-      "Gemini",
-      "Agent"
-    ],
-    "featured": false
   }
 ]
