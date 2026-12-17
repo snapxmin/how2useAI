@@ -1,5 +1,48 @@
 [
   {
+    "id": "perfectted-is-making-ai-everyone-s-advantage-y2ryyr",
+    "title": "OpenAI：PerfectTed is making AI everyone’s advantage",
+    "summary": "据 OpenAI 官方信息，Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a glob…",
+    "source": "OpenAI",
+    "url": "https://openai.com/business/customer-stories/perfectted",
+    "date": "2026-12-17",
+    "category": "大模型",
+    "tags": [
+      "OpenAI",
+      "GPT"
+    ],
+    "featured": true
+  },
+  {
+    "id": "signal-s-meredith-whittaker-warns-ai-could-end-private-messaging-within--mycqpu",
+    "title": "The Verge：Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+    "summary": "据 The Verge 官方信息，Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Sign…",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+    "date": "2026-12-17",
+    "category": "大模型",
+    "tags": [
+      "OpenAI",
+      "Google",
+      "Meta",
+      "GPT"
+    ],
+    "featured": true
+  },
+  {
+    "id": "what-artists-taught-us-about-creative-tools-in-2026-cqngxw",
+    "title": "Google：What artists taught us about creative tools in 2026",
+    "summary": "据 Google 官方信息，Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+    "source": "Google",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+    "date": "2026-12-17",
+    "category": "行业动态",
+    "tags": [
+      "Google"
+    ],
+    "featured": false
+  },
+  {
     "id": "how-deutsche-telekom-turns-conversation-into-connection-n5roko",
     "title": "OpenAI：How Deutsche Telekom turns conversation into connection",
     "summary": "据 OpenAI 官方信息，Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers an…",
@@ -10,7 +53,7 @@
     "tags": [
       "OpenAI"
     ],
-    "featured": true
+    "featured": false
   },
   {
     "id": "advancing-frontier-cyber-defense-with-gemini-titanium-zbt63r",
@@ -23,35 +66,18 @@
     "tags": [
       "Gemini"
     ],
-    "featured": true
-  },
-  {
-    "id": "states-sue-ai-giants-to-halt-ultrahazardous-ai-development-tr1yfw",
-    "title": "The Verge：States sue AI giants to halt ‘ultrahazardous’ AI development",
-    "summary": "据 The Verge 官方信息，Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop…",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-    "date": "2026-12-16",
-    "category": "大模型",
-    "tags": [
-      "OpenAI",
-      "Anthropic",
-      "Google",
-      "Meta"
-    ],
     "featured": false
   },
   {
-    "id": "dynamic-weird-machine-programming-3yjy9f",
-    "title": "OpenAI：Dynamic Weird Machine Programming",
-    "summary": "据 OpenAI 官方信息，OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably explo…",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/dynamic-weird-machine-programming",
-    "date": "2026-12-15",
+    "id": "pushing-the-frontier-of-natural-conversations-with-gemini-live-1-and-gem-une0do",
+    "title": "Google DeepMind：Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "summary": "据 Google DeepMind 官方信息，Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "source": "Google DeepMind",
+    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "date": "2026-12-16",
     "category": "大模型",
     "tags": [
-      "OpenAI",
-      "GPT"
+      "Gemini"
     ],
     "featured": false
   },
@@ -83,20 +109,6 @@
     "featured": false
   },
   {
-    "id": "how-gemini-4-is-helping-scientists-accelerate-their-research-1yflw9",
-    "title": "Google：How Gemini 4 is helping scientists accelerate their research",
-    "summary": "据 Google 官方信息，See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
-    "source": "Google",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-    "date": "2026-12-15",
-    "category": "大模型",
-    "tags": [
-      "Google",
-      "Gemini"
-    ],
-    "featured": false
-  },
-  {
     "id": "lyria-4-evolving-music-generation-into-co-production-ldafh5",
     "title": "Google DeepMind：Lyria 4: Evolving music generation into co-production",
     "summary": "据 Google DeepMind 官方信息，Lyria 4: Evolving music generation into co-production",
@@ -106,19 +118,6 @@
     "category": "AI产品",
     "tags": [
       "Google DeepMind"
-    ],
-    "featured": false
-  },
-  {
-    "id": "goodfire-one-of-openai-s-safety-auditors-raises-200m-at-2-1b-valuation-tuw8m7",
-    "title": "TechCrunch：Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-    "summary": "据 TechCrunch 官方信息，Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it…",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-    "date": "2026-12-15",
-    "category": "大模型",
-    "tags": [
-      "OpenAI"
     ],
     "featured": false
   },
