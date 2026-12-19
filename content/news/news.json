@@ -1,45 +1,59 @@
 [
   {
-    "id": "introducing-gpt-live-1-2-with-full-duplex-video-3dtgg",
-    "title": "OpenAI：Introducing GPT-Live-1.2 with full-duplex video",
-    "summary": "据 OpenAI 官方信息，GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real…",
+    "id": "the-year-ai-got-better-and-the-backlash-got-worse-52fpiq",
+    "title": "The Verge：The year AI got better, and the backlash got worse",
+    "summary": "据 The Verge 官方信息，Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cov…",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+    "date": "2026-12-19",
+    "category": "大模型",
+    "tags": [
+      "OpenAI",
+      "Anthropic",
+      "Google",
+      "Meta"
+    ],
+    "featured": true
+  },
+  {
+    "id": "staying-in-the-loop-measuring-human-oversight-of-agent-mediated-ai-resea-2qi6rq",
+    "title": "OpenAI：Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "summary": "据 OpenAI 官方信息，OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can …",
     "source": "OpenAI",
-    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "date": "2026-12-18",
+    "category": "AI产品",
+    "tags": [
+      "OpenAI",
+      "Agent"
+    ],
+    "featured": true
+  },
+  {
+    "id": "how-we-built-intelligent-ui-in-chatgpt-l63zwj",
+    "title": "OpenAI：How we built Intelligent UI in ChatGPT",
+    "summary": "据 OpenAI 官方信息，Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native rend…",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/how-we-built-intelligent-ui",
     "date": "2026-12-18",
     "category": "大模型",
     "tags": [
       "OpenAI",
       "GPT"
     ],
-    "featured": true
+    "featured": false
   },
   {
-    "id": "global-post-election-report-190699",
-    "title": "OpenAI：Global post-election report",
-    "summary": "据 OpenAI 官方信息，OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election…",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/global-post-election-report",
-    "date": "2026-12-17",
-    "category": "大模型",
+    "id": "google-s-2026-year-in-review-research-breakthroughs-for-the-agentic-era-ckhdrk",
+    "title": "Google：Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "summary": "据 Google 官方信息，Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+    "source": "Google",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "date": "2026-12-18",
+    "category": "AI产品",
     "tags": [
-      "OpenAI",
-      "GPT"
-    ],
-    "featured": true
-  },
-  {
-    "id": "signal-s-meredith-whittaker-warns-ai-could-end-private-messaging-within--mycqpu",
-    "title": "The Verge：Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-    "summary": "据 The Verge 官方信息，Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Sign…",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-    "date": "2026-12-17",
-    "category": "大模型",
-    "tags": [
-      "OpenAI",
       "Google",
-      "Meta",
-      "GPT"
+      "Agent"
     ],
     "featured": false
   },
@@ -51,19 +65,6 @@
     "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
     "date": "2026-12-17",
     "category": "行业动态",
-    "tags": [
-      "Google"
-    ],
-    "featured": false
-  },
-  {
-    "id": "try-the-new-google-finance-app-on-ios-for-real-time-market-data-and-inst-2drdms",
-    "title": "Google：Try the new Google Finance app on iOS for real-time market data and instant insights.",
-    "summary": "据 Google 官方信息，The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
-    "source": "Google",
-    "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-    "date": "2026-12-17",
-    "category": "AI产品",
     "tags": [
       "Google"
     ],
