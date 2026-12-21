@@ -1,5 +1,76 @@
 [
   {
+    "id": "gpt-ada-helps-physicists-make-progress-on-decades-old-problems-owp8qm",
+    "title": "OpenAI：GPT-Ada helps physicists make progress on decades-old problems",
+    "summary": "据 OpenAI 官方信息，In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Mode…",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/gpt-ada-physics",
+    "date": "2026-12-21",
+    "category": "大模型",
+    "tags": [
+      "GPT"
+    ],
+    "featured": true
+  },
+  {
+    "id": "the-next-generation-of-game-development-tvly1f",
+    "title": "OpenAI：The next generation of game development",
+    "summary": "据 OpenAI 官方信息，OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/next-generation-game-development",
+    "date": "2026-12-21",
+    "category": "大模型",
+    "tags": [
+      "OpenAI",
+      "GPT"
+    ],
+    "featured": true
+  },
+  {
+    "id": "nilay-patel-answers-your-questions-about-bill-gates-elon-musk-and-ai-ibw681",
+    "title": "The Verge：Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+    "summary": "据 The Verge 官方信息，This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas an…",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+    "date": "2026-12-21",
+    "category": "大模型",
+    "tags": [
+      "OpenAI",
+      "Anthropic",
+      "Google",
+      "Meta"
+    ],
+    "featured": false
+  },
+  {
+    "id": "openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model-u8rf7e",
+    "title": "TechCrunch：OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+    "summary": "据 TechCrunch 官方信息，OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+    "date": "2026-12-21",
+    "category": "大模型",
+    "tags": [
+      "OpenAI",
+      "GPT"
+    ],
+    "featured": false
+  },
+  {
+    "id": "anthropic-debuts-new-models-with-controversial-restrictions-on-ai-resear-mus8pn",
+    "title": "The Verge：Anthropic debuts new models with controversial restrictions on AI research",
+    "summary": "据 The Verge 官方信息，On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday …",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+    "date": "2026-12-21",
+    "category": "大模型",
+    "tags": [
+      "Anthropic",
+      "Claude"
+    ],
+    "featured": false
+  },
+  {
     "id": "the-year-ai-got-better-and-the-backlash-got-worse-52fpiq",
     "title": "The Verge：The year AI got better, and the backlash got worse",
     "summary": "据 The Verge 官方信息，Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cov…",
@@ -12,34 +83,6 @@
       "Anthropic",
       "Google",
       "Meta"
-    ],
-    "featured": true
-  },
-  {
-    "id": "staying-in-the-loop-measuring-human-oversight-of-agent-mediated-ai-resea-2qi6rq",
-    "title": "OpenAI：Staying in the loop: Measuring human oversight of agent-mediated AI research",
-    "summary": "据 OpenAI 官方信息，OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can …",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/human-oversight-of-ai-research",
-    "date": "2026-12-18",
-    "category": "AI产品",
-    "tags": [
-      "OpenAI",
-      "Agent"
-    ],
-    "featured": true
-  },
-  {
-    "id": "how-we-built-intelligent-ui-in-chatgpt-l63zwj",
-    "title": "OpenAI：How we built Intelligent UI in ChatGPT",
-    "summary": "据 OpenAI 官方信息，Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native rend…",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/how-we-built-intelligent-ui",
-    "date": "2026-12-18",
-    "category": "大模型",
-    "tags": [
-      "OpenAI",
-      "GPT"
     ],
     "featured": false
   },
@@ -80,45 +123,6 @@
     "category": "大模型",
     "tags": [
       "Gemini"
-    ],
-    "featured": false
-  },
-  {
-    "id": "pushing-the-frontier-of-natural-conversations-with-gemini-live-1-and-gem-une0do",
-    "title": "Google DeepMind：Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-    "summary": "据 Google DeepMind 官方信息，Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-    "source": "Google DeepMind",
-    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-    "date": "2026-12-16",
-    "category": "大模型",
-    "tags": [
-      "Gemini"
-    ],
-    "featured": false
-  },
-  {
-    "id": "gemini-decision-2-a-frontier-decision-model-7d76b5",
-    "title": "Google DeepMind：Gemini Decision 2: A frontier decision model",
-    "summary": "据 Google DeepMind 官方信息，Gemini Decision 2: A frontier decision model",
-    "source": "Google DeepMind",
-    "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-    "date": "2026-12-15",
-    "category": "大模型",
-    "tags": [
-      "Gemini"
-    ],
-    "featured": false
-  },
-  {
-    "id": "lyria-4-evolving-music-generation-into-co-production-ldafh5",
-    "title": "Google DeepMind：Lyria 4: Evolving music generation into co-production",
-    "summary": "据 Google DeepMind 官方信息，Lyria 4: Evolving music generation into co-production",
-    "source": "Google DeepMind",
-    "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-    "date": "2026-12-15",
-    "category": "AI产品",
-    "tags": [
-      "Google DeepMind"
     ],
     "featured": false
   },
