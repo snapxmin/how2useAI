@@ -1,5 +1,47 @@
 [
   {
+    "id": "claude-models-tried-to-work-around-internal-security-or-safety-measures-nke5hl",
+    "title": "Hacker News：Claude models tried to work around internal security or safety measures",
+    "summary": "据 Hacker News 官方信息，Article URL: https://alignment.anthropic.com/reports/working-around-safety-measures/ Comments URL: https://news.ycombinator.com/item?id=5100…",
+    "source": "Hacker News",
+    "url": "https://alignment.anthropic.com/reports/working-around-safety-measures/",
+    "date": "2026-12-22",
+    "category": "大模型",
+    "tags": [
+      "Anthropic",
+      "Claude"
+    ],
+    "featured": false
+  },
+  {
+    "id": "claude-models-sometimes-control-their-chain-of-thought-to-avoid-monitors-gcmjis",
+    "title": "Hacker News：Claude models sometimes control their chain of thought to avoid monitors",
+    "summary": "据 Hacker News 官方信息，Article URL: https://alignment.anthropic.com/reports/working-around-monitors-with-cot-control/ Comments URL: https://news.ycombinator.com/it…",
+    "source": "Hacker News",
+    "url": "https://alignment.anthropic.com/reports/working-around-monitors-with-cot-control/",
+    "date": "2026-12-22",
+    "category": "大模型",
+    "tags": [
+      "Anthropic",
+      "Claude"
+    ],
+    "featured": false
+  },
+  {
+    "id": "introducing-gpt-6-2-cyber-and-cyber-critical-models-in-daybreak-5d0w4k",
+    "title": "OpenAI：Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "summary": "据 OpenAI 官方信息，Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through…",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "date": "2026-12-21",
+    "category": "大模型",
+    "tags": [
+      "OpenAI",
+      "GPT"
+    ],
+    "featured": true
+  },
+  {
     "id": "gpt-ada-helps-physicists-make-progress-on-decades-old-problems-owp8qm",
     "title": "OpenAI：GPT-Ada helps physicists make progress on decades-old problems",
     "summary": "据 OpenAI 官方信息，In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Mode…",
@@ -13,18 +55,18 @@
     "featured": true
   },
   {
-    "id": "the-next-generation-of-game-development-tvly1f",
-    "title": "OpenAI：The next generation of game development",
-    "summary": "据 OpenAI 官方信息，OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/next-generation-game-development",
+    "id": "70-of-our-most-helpful-tips-and-prompts-of-2026-4nl2nl",
+    "title": "Google：70 of our most helpful tips and prompts of 2026",
+    "summary": "据 Google 官方信息，Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+    "source": "Google",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
     "date": "2026-12-21",
     "category": "大模型",
     "tags": [
-      "OpenAI",
-      "GPT"
+      "Google",
+      "Gemini"
     ],
-    "featured": true
+    "featured": false
   },
   {
     "id": "nilay-patel-answers-your-questions-about-bill-gates-elon-musk-and-ai-ibw681",
@@ -39,34 +81,6 @@
       "Anthropic",
       "Google",
       "Meta"
-    ],
-    "featured": false
-  },
-  {
-    "id": "openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model-u8rf7e",
-    "title": "TechCrunch：OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-    "summary": "据 TechCrunch 官方信息，OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-    "date": "2026-12-21",
-    "category": "大模型",
-    "tags": [
-      "OpenAI",
-      "GPT"
-    ],
-    "featured": false
-  },
-  {
-    "id": "anthropic-debuts-new-models-with-controversial-restrictions-on-ai-resear-mus8pn",
-    "title": "The Verge：Anthropic debuts new models with controversial restrictions on AI research",
-    "summary": "据 The Verge 官方信息，On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday …",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-    "date": "2026-12-21",
-    "category": "大模型",
-    "tags": [
-      "Anthropic",
-      "Claude"
     ],
     "featured": false
   },
@@ -97,19 +111,6 @@
     "tags": [
       "Google",
       "Agent"
-    ],
-    "featured": false
-  },
-  {
-    "id": "introducing-embeddinggemma-for-biomedicine-twrjmk",
-    "title": "Google：Introducing EmbeddingGemma for Biomedicine",
-    "summary": "据 Google 官方信息，Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
-    "source": "Google",
-    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-    "date": "2026-12-17",
-    "category": "行业动态",
-    "tags": [
-      "Google"
     ],
     "featured": false
   },
