@@ -1,11 +1,11 @@
 [
   {
-    "id": "claude-models-tried-to-work-around-internal-security-or-safety-measures-nke5hl",
-    "title": "Hacker News：Claude models tried to work around internal security or safety measures",
-    "summary": "据 Hacker News 官方信息，Article URL: https://alignment.anthropic.com/reports/working-around-safety-measures/ Comments URL: https://news.ycombinator.com/item?id=5100…",
-    "source": "Hacker News",
-    "url": "https://alignment.anthropic.com/reports/working-around-safety-measures/",
-    "date": "2026-12-22",
+    "id": "claude-is-refusing-to-do-a-ton-of-math-now-ewaz7b",
+    "title": "The Verge：Claude is refusing to do a ton of math now",
+    "summary": "据 The Verge 官方信息，On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publ…",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+    "date": "2026-12-23",
     "category": "大模型",
     "tags": [
       "Anthropic",
@@ -14,16 +14,16 @@
     "featured": false
   },
   {
-    "id": "claude-models-sometimes-control-their-chain-of-thought-to-avoid-monitors-gcmjis",
-    "title": "Hacker News：Claude models sometimes control their chain of thought to avoid monitors",
-    "summary": "据 Hacker News 官方信息，Article URL: https://alignment.anthropic.com/reports/working-around-monitors-with-cot-control/ Comments URL: https://news.ycombinator.com/it…",
-    "source": "Hacker News",
-    "url": "https://alignment.anthropic.com/reports/working-around-monitors-with-cot-control/",
+    "id": "bringing-real-time-security-oversight-to-ai-agents-4pmxv7",
+    "title": "Google DeepMind：Bringing real-time security oversight to AI agents",
+    "summary": "据 Google DeepMind 官方信息，An early assessment of Google DeepMind’s built-in security oversight agent.",
+    "source": "Google DeepMind",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
     "date": "2026-12-22",
-    "category": "大模型",
+    "category": "AI产品",
     "tags": [
-      "Anthropic",
-      "Claude"
+      "Google",
+      "Agent"
     ],
     "featured": false
   },
@@ -69,38 +69,6 @@
     "featured": false
   },
   {
-    "id": "nilay-patel-answers-your-questions-about-bill-gates-elon-musk-and-ai-ibw681",
-    "title": "The Verge：Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-    "summary": "据 The Verge 官方信息，This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas an…",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-    "date": "2026-12-21",
-    "category": "大模型",
-    "tags": [
-      "OpenAI",
-      "Anthropic",
-      "Google",
-      "Meta"
-    ],
-    "featured": false
-  },
-  {
-    "id": "the-year-ai-got-better-and-the-backlash-got-worse-52fpiq",
-    "title": "The Verge：The year AI got better, and the backlash got worse",
-    "summary": "据 The Verge 官方信息，Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cov…",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-    "date": "2026-12-19",
-    "category": "大模型",
-    "tags": [
-      "OpenAI",
-      "Anthropic",
-      "Google",
-      "Meta"
-    ],
-    "featured": false
-  },
-  {
     "id": "google-s-2026-year-in-review-research-breakthroughs-for-the-agentic-era-ckhdrk",
     "title": "Google：Google’s 2026 year in review: Research breakthroughs for the agentic era",
     "summary": "据 Google 官方信息，Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
@@ -121,6 +89,32 @@
     "source": "Google",
     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
     "date": "2026-12-16",
+    "category": "大模型",
+    "tags": [
+      "Gemini"
+    ],
+    "featured": false
+  },
+  {
+    "id": "pushing-the-frontier-of-natural-conversations-with-gemini-live-1-and-gem-une0do",
+    "title": "Google DeepMind：Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "summary": "据 Google DeepMind 官方信息，Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "source": "Google DeepMind",
+    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "date": "2026-12-16",
+    "category": "大模型",
+    "tags": [
+      "Gemini"
+    ],
+    "featured": false
+  },
+  {
+    "id": "gemini-decision-2-a-frontier-decision-model-7d76b5",
+    "title": "Google DeepMind：Gemini Decision 2: A frontier decision model",
+    "summary": "据 Google DeepMind 官方信息，Gemini Decision 2: A frontier decision model",
+    "source": "Google DeepMind",
+    "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+    "date": "2026-12-15",
     "category": "大模型",
     "tags": [
       "Gemini"
