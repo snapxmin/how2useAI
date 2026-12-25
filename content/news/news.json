@@ -14,21 +14,6 @@
     "featured": false
   },
   {
-    "id": "til-macbooks-are-accessible-from-claude-mobile-with-lid-closed-t009hj",
-    "title": "Hacker News：TIL: MacBooks are accessible from Claude Mobile with lid closed",
-    "summary": "据 Hacker News 官方信息，TL;DR - A a stolen phone could give the criminal vast access to your laptop and third-party apps via Claude. Set Claude Mobile to require fa…",
-    "source": "Hacker News",
-    "url": "https://news.ycombinator.com/item?id=51039415",
-    "date": "2026-12-24",
-    "category": "大模型",
-    "tags": [
-      "Anthropic",
-      "Claude",
-      "Agent"
-    ],
-    "featured": false
-  },
-  {
     "id": "a-sonnet-for-another-machine-wwt2d0",
     "title": "OpenAI：A Sonnet for Another Machine",
     "summary": "据 OpenAI 官方信息，OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
@@ -132,6 +117,19 @@
     "source": "Google",
     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
     "date": "2026-12-16",
+    "category": "大模型",
+    "tags": [
+      "Gemini"
+    ],
+    "featured": false
+  },
+  {
+    "id": "gemini-decision-2-a-frontier-decision-model-7d76b5",
+    "title": "Google DeepMind：Gemini Decision 2: A frontier decision model",
+    "summary": "据 Google DeepMind 官方信息，Gemini Decision 2: A frontier decision model",
+    "source": "Google DeepMind",
+    "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+    "date": "2026-12-15",
     "category": "大模型",
     "tags": [
       "Gemini"
