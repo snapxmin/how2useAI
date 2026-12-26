@@ -1,5 +1,33 @@
 [
   {
+    "id": "show-hn-rex-agent-1-orchestrator-for-claude-code-and-codex-on-rex-termin-lqv8xw",
+    "title": "Hacker News：Show HN: Rex-agent – 1 orchestrator for Claude Code and Codex on Rex terminal",
+    "summary": "据 Hacker News 官方信息，Article URL: https://github.com/iliyavalchanov/rex-agent Comments URL: https://news.ycombinator.com/item?id=51061441 Points: 2 # Comments: 1",
+    "source": "Hacker News",
+    "url": "https://github.com/iliyavalchanov/rex-agent",
+    "date": "2026-12-26",
+    "category": "大模型",
+    "tags": [
+      "Claude",
+      "Agent"
+    ],
+    "featured": false
+  },
+  {
+    "id": "ask-hn-any-experience-using-ai-tools-to-help-a-kid-with-high-school-math-t1j3ky",
+    "title": "Hacker News：Ask HN: Any experience using AI tools to help a kid with high school math?",
+    "summary": "据 Hacker News 官方信息，I am thinking of working with my kid on math study with Google Antigravity, or any other AI agent. I was planning to scan her textbook and e…",
+    "source": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=51062092",
+    "date": "2026-12-26",
+    "category": "AI产品",
+    "tags": [
+      "Google",
+      "Agent"
+    ],
+    "featured": false
+  },
+  {
     "id": "openai-resumes-testing-model-that-wrote-poetry-and-held-a-wedding-9wla15",
     "title": "The Verge：OpenAI resumes testing model that wrote poetry and held a wedding",
     "summary": "据 The Verge 官方信息，OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after…",
@@ -38,20 +66,6 @@
     "tags": [
       "Anthropic",
       "Claude"
-    ],
-    "featured": false
-  },
-  {
-    "id": "bringing-real-time-security-oversight-to-ai-agents-4pmxv7",
-    "title": "Google DeepMind：Bringing real-time security oversight to AI agents",
-    "summary": "据 Google DeepMind 官方信息，An early assessment of Google DeepMind’s built-in security oversight agent.",
-    "source": "Google DeepMind",
-    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-    "date": "2026-12-22",
-    "category": "AI产品",
-    "tags": [
-      "Google",
-      "Agent"
     ],
     "featured": false
   },
@@ -117,19 +131,6 @@
     "source": "Google",
     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
     "date": "2026-12-16",
-    "category": "大模型",
-    "tags": [
-      "Gemini"
-    ],
-    "featured": false
-  },
-  {
-    "id": "gemini-decision-2-a-frontier-decision-model-7d76b5",
-    "title": "Google DeepMind：Gemini Decision 2: A frontier decision model",
-    "summary": "据 Google DeepMind 官方信息，Gemini Decision 2: A frontier decision model",
-    "source": "Google DeepMind",
-    "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-    "date": "2026-12-15",
     "category": "大模型",
     "tags": [
       "Gemini"
