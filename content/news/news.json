@@ -1,28 +1,40 @@
 [
   {
-    "id": "show-hn-rex-agent-1-orchestrator-for-claude-code-and-codex-on-rex-termin-lqv8xw",
-    "title": "Hacker News：Show HN: Rex-agent – 1 orchestrator for Claude Code and Codex on Rex terminal",
-    "summary": "据 Hacker News 官方信息，Article URL: https://github.com/iliyavalchanov/rex-agent Comments URL: https://news.ycombinator.com/item?id=51061441 Points: 2 # Comments: 1",
+    "id": "yawn-wake-a-closed-macbook-from-your-iphone-for-claude-code-and-codex-kabfyf",
+    "title": "Hacker News：Yawn – Wake a Closed MacBook from Your iPhone for Claude Code and Codex",
+    "summary": "据 Hacker News 官方信息，Article URL: https://github.com/starlit-sh/yawn Comments URL: https://news.ycombinator.com/item?id=51075237 Points: 1 # Comments: 1",
     "source": "Hacker News",
-    "url": "https://github.com/iliyavalchanov/rex-agent",
-    "date": "2026-12-26",
+    "url": "https://github.com/starlit-sh/yawn",
+    "date": "2026-12-27",
     "category": "大模型",
     "tags": [
-      "Claude",
-      "Agent"
+      "Claude"
     ],
     "featured": false
   },
   {
-    "id": "ask-hn-any-experience-using-ai-tools-to-help-a-kid-with-high-school-math-t1j3ky",
-    "title": "Hacker News：Ask HN: Any experience using AI tools to help a kid with high school math?",
-    "summary": "据 Hacker News 官方信息，I am thinking of working with my kid on math study with Google Antigravity, or any other AI agent. I was planning to scan her textbook and e…",
+    "id": "dedicated-cryptanalysis-safeguards-for-gemini-90gud9",
+    "title": "Hacker News：Dedicated Cryptanalysis Safeguards for Gemini",
+    "summary": "据 Hacker News 官方信息，Article URL: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/ Comments URL: https://news.ycombinator.com/item?id=…",
     "source": "Hacker News",
-    "url": "https://news.ycombinator.com/item?id=51062092",
-    "date": "2026-12-26",
-    "category": "AI产品",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "date": "2026-12-27",
+    "category": "大模型",
     "tags": [
       "Google",
+      "Gemini"
+    ],
+    "featured": false
+  },
+  {
+    "id": "vrakhir-the-ai-agent-first-yoast-alternative-fast-native-cli-o28ry8",
+    "title": "Hacker News：Vrakhir – The AI-agent-first Yoast alternative. Fast native CLI",
+    "summary": "据 Hacker News 官方信息，Article URL: https://github.com/sergiotapia/vrakhir Comments URL: https://news.ycombinator.com/item?id=51074530 Points: 1 # Comments: 0",
+    "source": "Hacker News",
+    "url": "https://github.com/sergiotapia/vrakhir",
+    "date": "2026-12-27",
+    "category": "AI产品",
+    "tags": [
       "Agent"
     ],
     "featured": false
@@ -54,20 +66,6 @@
       "Agent"
     ],
     "featured": true
-  },
-  {
-    "id": "claude-is-refusing-to-do-a-ton-of-math-now-ewaz7b",
-    "title": "The Verge：Claude is refusing to do a ton of math now",
-    "summary": "据 The Verge 官方信息，On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publ…",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-    "date": "2026-12-23",
-    "category": "大模型",
-    "tags": [
-      "Anthropic",
-      "Claude"
-    ],
-    "featured": false
   },
   {
     "id": "introducing-gpt-6-2-cyber-and-cyber-critical-models-in-daybreak-5d0w4k",
