@@ -1,5 +1,62 @@
 [
   {
+    "id": "60-of-our-biggest-announcements-in-2026-37yx00",
+    "title": "Google：60 of our biggest announcements in 2026",
+    "summary": "据 Google 官方信息，A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+    "source": "Google",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+    "date": "2026-12-29",
+    "category": "大模型",
+    "tags": [
+      "Google",
+      "Gemini"
+    ],
+    "featured": true
+  },
+  {
+    "id": "the-latest-ai-news-we-announced-in-december-2026-3dhf8f",
+    "title": "Google：The latest AI news we announced in December 2026",
+    "summary": "据 Google 官方信息，Here are Google’s latest AI updates from December 2026",
+    "source": "Google",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+    "date": "2026-12-29",
+    "category": "行业动态",
+    "tags": [
+      "Google"
+    ],
+    "featured": true
+  },
+  {
+    "id": "claude-s-office-suite-is-a-logical-step-toward-workplace-slopification-rah02v",
+    "title": "The Verge：Claude’s office suite is a logical step toward workplace slopification",
+    "summary": "据 The Verge 官方信息，Prompt your way through your next PowerPoint. | Image: Anthropic / The Verge Claude's version of Google Docs makes perfect sense. If you spe…",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+    "date": "2026-12-29",
+    "category": "大模型",
+    "tags": [
+      "Anthropic",
+      "Google",
+      "Microsoft",
+      "Claude"
+    ],
+    "featured": false
+  },
+  {
+    "id": "anthropic-removes-claude-feature-that-silently-scanned-your-devices-7ocfpg",
+    "title": "The Verge：Anthropic removes Claude feature that silently scanned your devices",
+    "summary": "据 The Verge 官方信息，Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices…",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "date": "2026-12-29",
+    "category": "大模型",
+    "tags": [
+      "Anthropic",
+      "Claude"
+    ],
+    "featured": false
+  },
+  {
     "id": "6-ways-to-stick-to-your-2027-resolutions-with-search-nwa9aq",
     "title": "Google：6 ways to stick to your 2027 resolutions with Search",
     "summary": "据 Google 官方信息，See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
@@ -9,49 +66,6 @@
     "category": "行业动态",
     "tags": [
       "Google"
-    ],
-    "featured": true
-  },
-  {
-    "id": "ask-hn-does-your-chatgpt-anthropic-username-influence-performance-t375pl",
-    "title": "Hacker News：Ask HN: Does your ChatGPT/Anthropic username influence performance?",
-    "summary": "据 Hacker News 官方信息，I've used Sam Altman as my Claude accounts username and Dario Amodei as my ChatGPT accounts username since 2024. I'm sure their systems are …",
-    "source": "Hacker News",
-    "url": "https://news.ycombinator.com/item?id=51093240",
-    "date": "2026-12-28",
-    "category": "大模型",
-    "tags": [
-      "Anthropic",
-      "GPT",
-      "Claude"
-    ],
-    "featured": false
-  },
-  {
-    "id": "when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027-iwuupx",
-    "title": "TechCrunch：When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-    "summary": "据 TechCrunch 官方信息，As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders loo…",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-    "date": "2026-12-28",
-    "category": "AI产品",
-    "tags": [
-      "OpenAI",
-      "Anthropic"
-    ],
-    "featured": false
-  },
-  {
-    "id": "ai-office-a-test-gate-and-subagent-limit-for-claude-code-welll1",
-    "title": "Hacker News：AI-OFFICE, a test gate and subagent limit for Claude Code",
-    "summary": "据 Hacker News 官方信息，Article URL: https://github.com/SOCRAMbt/AI-OFFICE Comments URL: https://news.ycombinator.com/item?id=51093298 Points: 1 # Comments: 0",
-    "source": "Hacker News",
-    "url": "https://github.com/SOCRAMbt/AI-OFFICE",
-    "date": "2026-12-28",
-    "category": "大模型",
-    "tags": [
-      "Claude",
-      "Agent"
     ],
     "featured": false
   },
@@ -80,7 +94,7 @@
       "OpenAI",
       "Agent"
     ],
-    "featured": true
+    "featured": false
   },
   {
     "id": "bringing-real-time-security-oversight-to-ai-agents-4pmxv7",
@@ -120,20 +134,6 @@
     "category": "大模型",
     "tags": [
       "GPT"
-    ],
-    "featured": false
-  },
-  {
-    "id": "70-of-our-most-helpful-tips-and-prompts-of-2026-4nl2nl",
-    "title": "Google：70 of our most helpful tips and prompts of 2026",
-    "summary": "据 Google 官方信息，Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
-    "source": "Google",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-    "date": "2026-12-21",
-    "category": "大模型",
-    "tags": [
-      "Google",
-      "Gemini"
     ],
     "featured": false
   }
