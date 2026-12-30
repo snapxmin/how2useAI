@@ -1,5 +1,60 @@
 [
   {
+    "id": "show-hn-can-ai-spot-mistakes-that-a-normal-human-can-u7jssl",
+    "title": "Hacker News：Show HN: Can AI spot mistakes that a normal Human can?",
+    "summary": "据 Hacker News 官方信息，I had an idea, of a new number system in which infinity works in a different way and is limited to some extent. I had a rough idea of it. 10…",
+    "source": "Hacker News",
+    "url": "https://github.com/arsh-infinity/pythagorean-circle",
+    "date": "2026-12-30",
+    "category": "大模型",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "Agent"
+    ],
+    "featured": true
+  },
+  {
+    "id": "google-s-gemini-ai-code-breach-is-being-investigated-by-the-fbi-f9zlsr",
+    "title": "The Verge：Google’s Gemini AI code breach is being investigated by the FBI",
+    "summary": "据 The Verge 官方信息，The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI m…",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "date": "2026-12-30",
+    "category": "大模型",
+    "tags": [
+      "Google",
+      "Gemini"
+    ],
+    "featured": false
+  },
+  {
+    "id": "the-year-ai-hacked-it-all-3r6phm",
+    "title": "The Verge：The year AI hacked it all",
+    "summary": "据 The Verge 官方信息，2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the…",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+    "date": "2026-12-30",
+    "category": "大模型",
+    "tags": [
+      "Anthropic"
+    ],
+    "featured": false
+  },
+  {
+    "id": "spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt-8rfesr",
+    "title": "Hacker News：SpaceX and Tesla Lose Anthropic Access After Covertly Lifting Models: NYT",
+    "summary": "据 Hacker News 官方信息，Article URL: https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt Com…",
+    "source": "Hacker News",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
+    "date": "2026-12-30",
+    "category": "大模型",
+    "tags": [
+      "Anthropic"
+    ],
+    "featured": false
+  },
+  {
     "id": "60-of-our-biggest-announcements-in-2026-37yx00",
     "title": "Google：60 of our biggest announcements in 2026",
     "summary": "据 Google 官方信息，A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
@@ -27,36 +82,6 @@
     "featured": true
   },
   {
-    "id": "claude-s-office-suite-is-a-logical-step-toward-workplace-slopification-rah02v",
-    "title": "The Verge：Claude’s office suite is a logical step toward workplace slopification",
-    "summary": "据 The Verge 官方信息，Prompt your way through your next PowerPoint. | Image: Anthropic / The Verge Claude's version of Google Docs makes perfect sense. If you spe…",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-    "date": "2026-12-29",
-    "category": "大模型",
-    "tags": [
-      "Anthropic",
-      "Google",
-      "Microsoft",
-      "Claude"
-    ],
-    "featured": false
-  },
-  {
-    "id": "anthropic-removes-claude-feature-that-silently-scanned-your-devices-7ocfpg",
-    "title": "The Verge：Anthropic removes Claude feature that silently scanned your devices",
-    "summary": "据 The Verge 官方信息，Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices…",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-    "date": "2026-12-29",
-    "category": "大模型",
-    "tags": [
-      "Anthropic",
-      "Claude"
-    ],
-    "featured": false
-  },
-  {
     "id": "6-ways-to-stick-to-your-2027-resolutions-with-search-nwa9aq",
     "title": "Google：6 ways to stick to your 2027 resolutions with Search",
     "summary": "据 Google 官方信息，See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
@@ -70,19 +95,6 @@
     "featured": false
   },
   {
-    "id": "dedicated-cryptanalysis-safeguards-for-gemini-90gud9",
-    "title": "Google DeepMind：Dedicated cryptanalysis safeguards for Gemini",
-    "summary": "据 Google DeepMind 官方信息，Dedicated cryptanalysis safeguards for Gemini",
-    "source": "Google DeepMind",
-    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-    "date": "2026-12-27",
-    "category": "大模型",
-    "tags": [
-      "Gemini"
-    ],
-    "featured": true
-  },
-  {
     "id": "a-sonnet-for-another-machine-wwt2d0",
     "title": "OpenAI：A Sonnet for Another Machine",
     "summary": "据 OpenAI 官方信息，OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
@@ -92,20 +104,6 @@
     "category": "AI产品",
     "tags": [
       "OpenAI",
-      "Agent"
-    ],
-    "featured": false
-  },
-  {
-    "id": "bringing-real-time-security-oversight-to-ai-agents-4pmxv7",
-    "title": "Google DeepMind：Bringing real-time security oversight to AI agents",
-    "summary": "据 Google DeepMind 官方信息，An early assessment of Google DeepMind’s built-in security oversight agent.",
-    "source": "Google DeepMind",
-    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-    "date": "2026-12-22",
-    "category": "AI产品",
-    "tags": [
-      "Google",
       "Agent"
     ],
     "featured": false
